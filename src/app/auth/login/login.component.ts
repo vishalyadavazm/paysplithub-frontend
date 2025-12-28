@@ -22,10 +22,6 @@ export class LoginComponent implements OnInit {
       return;
     }
 
-    console.log('Login Data:', {
-      email: this.email,
-      password: this.password,
-    });
 
     // TODO: Call backend API here
   }
